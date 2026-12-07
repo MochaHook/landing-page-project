@@ -11,10 +11,14 @@ body{
 body > *
 {
     padding: 0 15vw;
+    padding-bottom: 20px;
 }
 
 h1 {
     color: white;
+}
+h2 {
+    text-align: center;
 }
 .top p {
     color:#c4c4c4
@@ -43,8 +47,9 @@ h1 {
     justify-content: space-between;
     align-items: flex-start;
     padding: 32px 0;
-    margin-bottom: 16px;
-    gap: 20px;
+    /* gap: 20px;   */
+    /* flex: 1; not needed yet maybe */
+    /* make band photo share space with text evenly */
 }
 
 .top-text > * {
@@ -53,6 +58,41 @@ h1 {
 }
 
 .band-photo {
+    /* height: auto; */
+    flex-basis: 100%;
     border: 4px inset #000;
+    object-fit: cover;
 }
 
+.content {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+}
+
+.member-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.info {
+    flex: 0 1;
+    /* display: flex;
+    flex-direction: column; */
+}
+
+.member {
+    object-fit: cover;
+    width: 150px;
+    height: 150px;
+    border: 2px solid black;
+    border-radius: 20%;
+    object-position: 20% 50%;
+
+    /* ehh gotta figure this one out, it is close; */
+}
+
+.footer {
+    background-color: #1f283d;
+}
