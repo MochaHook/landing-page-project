@@ -57,11 +57,13 @@ h2 {
     /* make band photo share space with text evenly */
 }
 
-/* .top-text {
+.top-text {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-} */
+    align-items: flex-start;
+    flex: 1;
+}
 
 .top-text > * {
     margin: 0;
@@ -74,8 +76,9 @@ h2 {
     /* change flex basis, have image take up of half the space */
     flex: 1;
     border: 4px inset #000;
-    height: 350px;
+    /* height: auto;  did not work*/
     object-fit: cover;
+    align-self: center;
 }
 
 .content {
@@ -106,6 +109,9 @@ h2 {
     object-position: 20% 50%;
     /* i think i pretty much got it  */
 }
+
+
+
 
 .footer {
     background-color: #1f283d;
