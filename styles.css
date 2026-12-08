@@ -47,6 +47,11 @@ h2 {
     list-style-type: none;
 }
 
+.nav-link a {
+    color: lime;
+    text-decoration: none;
+}
+
 .top {
     display: flex;
     /* justify-content: center; */
@@ -150,18 +155,24 @@ h2 {
     align-items: center;
     border-radius: 20px;
     background-color: rgb(106, 106, 253);
-    padding: 40px 40px;
+    padding: 40px;
     margin: 40px 10px;
     /* flex-direction: column; */
 }
 
 .banner-text * {
-    color: #F9FAF8;
+    color: #F9FAF8; 
     margin: 0;
+    margin-bottom: 6px;
 }
 .banner button {
-    padding: 8px;
-    border-radius: 20px;
+    padding: 6px 18px;
+    border: 2px solid #F9FAF8;
+    border-radius: 10px;
+    background-color: transparent;
+    color: #F9FAF8;
+    font-size: 16px;
+    font-weight: 700;
 }
 
 .footer {
