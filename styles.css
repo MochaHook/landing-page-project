@@ -111,7 +111,32 @@ h2 {
 }
 
 
+.testimonial {
+    background-color: #E5E7EB;
+    font-size: 36px;
+    font-weight: 300;
 
+    /* padding: 0 10px;  */
+}
+.quote-block {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: flex-end;
+    padding: 50px;
+    margin: 30px 0;
+}
+
+.quote {
+    font-style: italic;
+}
+.quote, .quote-source {
+    margin: 0;
+}
+.quote-source {
+    font-weight: 500;
+    /* align-self: flex-end; */
+}
 
 .footer {
     background-color: #1f283d;
