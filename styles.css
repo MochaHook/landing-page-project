@@ -67,7 +67,7 @@ h2 {
     flex-direction: column;
     justify-content: space-between;
     align-items: flex-start;
-    flex: 1 80%;
+    flex: 1;
 }
 
 .top-text > * {
@@ -82,7 +82,7 @@ h2 {
     /* change flex basis, have image take up of half the space */
     flex: 1;
     border: 4px inset #000;
-    height: 350px;
+    /* height: 350px; */
       /* above did not work, very curious about it */
     object-fit: cover;
     align-self: center;
